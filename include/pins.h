@@ -6,5 +6,6 @@
 
 // nên dùng `constexpr` thay cho `#define` để chỉ kiểu dữ liệu rõ ràng
 constexpr uint8_t PIN_RELAY_PUMP = 26;
+constexpr uint8_t PIN_RELAY_FAN = 27;
 
 #endif
