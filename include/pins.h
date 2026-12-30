@@ -5,6 +5,6 @@
 #include <stdint.h>
 
 // nên dùng `constexpr` thay cho `#define` để chỉ kiểu dữ liệu rõ ràng
-
+constexpr uint8_t PIN_RELAY_PUMP = 26;
 
 #endif
