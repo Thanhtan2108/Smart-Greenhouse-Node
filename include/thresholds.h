@@ -1,4 +1,6 @@
-// Thay chuẩn include guard (nên biết thêm)
-#pragma once
+#ifndef THRESHOLDS_H
+#define THRESHOLDS_H
 
 #include <stdint.h>
+
+#endif
